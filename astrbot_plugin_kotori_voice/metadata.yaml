@@ -1,6 +1,6 @@
 name: astrbot_plugin_kotori_voice
 display_name: Kotori语音回复
-desc: 拦截LLM回复，调用VoxCPM2 TTS生成Kotori日语语音并发送
-version: v1.0.0
+desc: LLM中文回复→翻译日语→Kotori语音发送。中文文字+日语语音。
+version: v1.1.0
 author: AstrBot Community
 repo: https://github.com/user/astrbot_plugin_kotori_voice
