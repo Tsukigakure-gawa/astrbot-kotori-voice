@@ -3,4 +3,4 @@ display_name: Kotori语音回复
 desc: LLM中文回复→翻译日语→Kotori语音发送。中文文字+日语语音。
 version: v1.1.0
 author: AstrBot Community
-repo: https://github.com/user/astrbot_plugin_kotori_voice
+repo: https://github.com/Tsukigakure-gawa/astrbot-kotori-voice
