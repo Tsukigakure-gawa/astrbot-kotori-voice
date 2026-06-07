@@ -14,7 +14,7 @@ import asyncio
 import urllib.parse
 
 # ===== 配置 =====
-TTS_API = "https://uu644366-7808804f0022.westd.seetacloud.com:8443"
+TTS_API = os.environ.get("KOTORI_TTS_API", "http://localhost:8000")
 DEFAULT_VOICE = "kotori_jp"
 TRANSLATE_API = "https://api.mymemory.translated.net/get"
 # ===============

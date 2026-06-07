@@ -6,10 +6,10 @@
 
 | 项目 | 详情 |
 |------|------|
-| 实例 ID | `pro-7808804f0022` |
+| 实例 ID | (见控制台) |
 | GPU | NVIDIA RTX 5090 (32GB) |
 | 区域 | 西北B区 (west-D) |
-| SSH | `ssh -p 25244 root@connect.westd.seetacloud.com` |
+| SSH | 见 AutoDL 控制台 |
 | 应用镜像 | VoxCPM2_TTS v1.1 |
 | 模型 | VoxCPM2 (4.7GB, 已下载到 `/root/models/VoxCPM2/`) |
 | TTS 方案 | 标准 voxcpm 包 (无需 flash_attn) |
@@ -114,7 +114,7 @@ AstrBot 原生支持 OpenAI TTS 协议。但本服务的接口略有不同（使
 
 ```bash
 # SSH 进入
-ssh -p 25244 root@connect.westd.seetacloud.com
+ssh -p <PORT> root@<HOST>
 
 # 查看服务状态
 curl http://localhost:6008/health
@@ -139,7 +139,7 @@ curl -X POST https://www.autodl.art/api/v1/adl_dev/dev/instance/pro/list \
 curl -X POST https://www.autodl.art/api/v1/adl_dev/dev/instance/pro/power_off \
   -H "Authorization: <TOKEN>" \
   -H "Content-Type: application/json" \
-  -d '{"instance_uuid":"pro-7808804f0022"}'
+  -d '{"instance_uuid":"<INSTANCE_ID>"}'
 ```
 
 ## 八、已知问题

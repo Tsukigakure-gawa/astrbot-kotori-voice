@@ -49,7 +49,7 @@ docker restart astrbot
 
 ### 3. TTS API 配置
 
-插件默认使用 `https://uu644366-7808804f0022.westd.seetacloud.com:8443`，
+插件默认使用 `https://你的TTS服务地址`，
 如需修改，编辑 `main.py` 顶部的 `TTS_API` 变量。
 
 ### 4. 工作原理
