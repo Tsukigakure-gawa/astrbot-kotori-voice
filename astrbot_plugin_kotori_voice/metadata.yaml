@@ -1,0 +1,19 @@
+name: astrbot_plugin_kotori_voice
+display_name: Kotori语音回复
+short_desc: 将LLM文字回复转为Kotori日语语音，通过QQ/其他平台发送
+desc: >
+  拦截 LLM 回复的文字内容，调用 VoxCPM2 TTS 服务（Kotori音色克隆），
+  生成日语语音并通过消息平台发送给用户。
+  支持 QQ、Telegram、企业微信等所有 AstrBot 平台。
+version: v1.0.0
+author: AstrBot Community
+repo: https://github.com/user/astrbot_plugin_kotori_voice
+support_platforms:
+  - qq_official
+  - qq_official_webhook
+  - aiocqhttp
+  - telegram
+  - wecom
+  - discord
+  - slack
+  - lark
